@@ -1,0 +1,48 @@
+body {
+    color: rebeccapurple;
+}
+
+h1 {
+    color: blue;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+div {
+    color: red;
+    font-size: 32px;
+    font-style: italic;
+    display: block;
+
+}
+
+.webclass {
+    font-size: 22px;
+    font-style: bold;
+    background-color: aqua;
+    /* display: inline; */
+}
+
+#month {
+    font-size: 72px;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: coral;
+}
+
+p {
+    display: inline-block;
+}
+
+#month_6 {
+    background-color: yellowgreen;
+    width: 100px;
+}
+
+#month_5 {
+    background-color: yellow;
+    width: 100px;
+}
+
+#month_4 {
+    background-color: black;
+    width: 100px;
+}
